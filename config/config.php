@@ -4,7 +4,7 @@
 
 $dbConfig = [
     'host' => 'localhost',
-    'dbname' => 'aescisyny',
+    'dbname' => 'rapport_visite',
     'user' => 'root',
     'password' => ''
 ];
