@@ -1,0 +1,138 @@
+<!-- Formulaire des informations client avec modifications pour le nouveau système de code projet -->
+<fieldset class="mb-4">
+    <legend>
+        <i class="fas fa-user-alt me-2"></i>Informations Client
+    </legend>
+    
+    <!-- Conteneur de recherche client avec autocomplétion -->
+    <div class="form-group client-search-container mb-3">
+        <label for="nom-client" class="form-label required">Nom du client <span class="text-danger">*</span></label>
+        <div class="input-group">
+            <input type="text" id="nom-client" name="nom_client" class="form-control" required placeholder="Nom complet du client" />
+            <button type="button" id="search-client-btn" class="btn btn-outline-primary">
+                <i class="fas fa-search"></i> Rechercher
+            </button>
+        </div>
+        <div id="client-results" class="list-group mt-2 position-absolute w-100 shadow-sm" style="display: none; z-index: 1000;"></div>
+        <div class="form-text">Saisissez le nom du client ou recherchez-le dans la base de données</div>
+    </div>
+    
+    <!-- Informations du client sélectionné (masqué par défaut) -->
+    <div id="selected-client-info" class="mt-3 p-3 border rounded bg-light d-none"></div>
+    
+    <!-- Autres champs du client -->
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group mb-3">
+                <label for="telephone-client" class="form-label required">Téléphone <span class="text-danger">*</span></label>
+                <input type="tel" id="telephone-client" name="telephone_client" class="form-control" required placeholder="Numéro de téléphone" />
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="form-group mb-3">
+                <label for="email-client" class="form-label">Email</label>
+                <input type="email" id="email-client" name="email_client" class="form-control" placeholder="Email du client" />
+            </div>
+        </div>
+    </div>
+    
+    <div class="form-group mb-3">
+        <label for="localisation-client" class="form-label required">Localisation <span class="text-danger">*</span></label>
+        <div class="input-group">
+            <input type="text" id="localisation-client" name="localisation_client" class="form-control" required placeholder="Adresse complète" />
+            <button class="btn btn-outline-secondary" type="button" onclick="detecterPosition()">
+                <i class="fas fa-map-marker-alt"></i>
+            </button>
+        </div>
+        <div id="suggestions-localisation" class="list-group mt-1"></div>
+    </div>
+    
+    <!-- Statut client -->
+    <div class="form-group mb-3">
+        <label class="form-label">Statut</label>
+        <div class="d-flex flex-wrap">
+            <div class="form-check me-4">
+                <input class="form-check-input" type="checkbox" id="en-chantier" name="en_chantier" value="Oui">
+                <label class="form-check-label" for="en-chantier">En chantier</label>
+            </div>
+            <div class="form-check me-4">
+                <input class="form-check-input" type="checkbox" id="habitation" name="habitation" value="Oui">
+                <label class="form-check-label" for="habitation">Habitation</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="autres" name="autres" value="Oui" onchange="toggleAutresText()">
+                <label class="form-check-label" for="autres">Autres</label>
+            </div>
+            <div id="autres-container" class="ms-3" style="display: none;">
+                <input type="text" id="autres-text" name="autres_text" class="form-control form-control-sm" placeholder="Précisez...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Choix de la taille du projet (nouveau) -->
+    <div class="form-group taille-projet-container mb-3">
+        <label class="form-label">Taille du projet</label>
+        <div class="btn-group" role="group">
+            <input type="radio" class="btn-check" name="taille_projet" id="taille-petit" value="P" autocomplete="off">
+            <label class="btn btn-outline-secondary" for="taille-petit">Petit (P)</label>
+            
+            <input type="radio" class="btn-check" name="taille_projet" id="taille-moyen" value="M" autocomplete="off" checked>
+            <label class="btn btn-outline-secondary" for="taille-moyen">Moyen (M)</label>
+            
+            <input type="radio" class="btn-check" name="taille_projet" id="taille-grand" value="G" autocomplete="off">
+            <label class="btn btn-outline-secondary" for="taille-grand">Grand (G)</label>
+        </div>
+    </div>
+</fieldset>
+
+<!-- Acteurs du rapport -->
+<fieldset class="mb-4">
+    <legend>
+        <i class="fas fa-users me-2"></i>Acteurs
+    </legend>
+    <div id="acteurs-container">
+        <div class="row acteur-row mb-3">
+            <div class="col-md-12">
+                <div class="p-3 border rounded">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="mb-0">Acteur Principal</h5>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group mb-2">
+                                <label class="form-label required">Nom <span class="text-danger">*</span></label>
+                                <input type="text" name="acteur_nom[]" class="form-control" required placeholder="Nom de l'acteur">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group mb-2">
+                                <label class="form-label">Fonction</label>
+                                <input type="text" name="acteur_fonction[]" class="form-control" placeholder="Fonction de l'acteur">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group mb-2">
+                                <label class="form-label">Entreprise</label>
+                                <input type="text" name="acteur_entreprise[]" class="form-control" placeholder="Entreprise de l'acteur">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group mb-2">
+                                <label class="form-label">Email</label>
+                                <input type="email" name="acteur_email[]" class="form-control" placeholder="Email de l'acteur">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="d-flex justify-content-end mt-2">
+        <button type="button" class="btn btn-outline-primary" onclick="ajouterActeur()">
+            <i class="fas fa-plus me-2"></i>Ajouter un acteur
+        </button>
+    </div>
+</fieldset>

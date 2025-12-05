@@ -1,0 +1,2246 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<title>Daily Report</title>
+<meta content='application/vnd.ms-excel;charset=UTF-8' http-equiv=Content-type />
+<meta name=ProgId content=Excel.Sheet />
+<meta name=Generator content="Microsoft Excel 11">
+<style type="text/css">
+<!--table
+@page{}
+-->
+</style>
+<!--[if gte mso 9]><xml>
+  <x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet>
+    <x:Name>Sheet1</x:Name>
+    <x:WorksheetOptions><x:Panes>
+    </x:Panes></x:WorksheetOptions>
+    </x:ExcelWorksheet></x:ExcelWorksheets>
+  </x:ExcelWorkbook>
+</xml>
+<![endif]-->
+</head>
+<body>
+<!-- SECTION: PH -->
+<table class="PH">
+<tr>
+</tr>
+</table>
+<!-- SECTION: Detail2 -->
+<table class="Detail2">
+<tr>
+<td align="center" colspan=20 style="vnd.ms-excel.numberformat:@"><b>DYM MANUFACTURE</b></td>
+</tr>
+<tr>
+<td align="center" colspan=20 style="vnd.ms-excel.numberformat:@"><b>Rapport de presence</b></td>
+</tr>
+<tr>
+<td align="center" colspan=20 style="vnd.ms-excel.numberformat:@"><b>2025-09-19 00:00:00 - 2025-09-19 23:59:59</b></td>
+</tr>
+<tr>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Index</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Identifiant de la personne</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Nom</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Service</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Poste</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Sexe</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Date:</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Semaine</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Emploi du temps</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Arrivée</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Départ</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Travail</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Heures supplémentaires</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Présent</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>En retard</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>En Avance</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Absent</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Départ</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>État</b></td>
+<td align="center" style="vnd.ms-excel.numberformat:@"><b>Enregistrements</b></td>
+</tr>
+</table>
+<!-- SECTION: Daily_Report -->
+<table class="Daily_Report">
+<tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">1</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000051</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kesse Zingbe Fabe Stephane</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">09:16:57</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:35:07</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">558</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">77</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">09:16:57 18:35:07</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">2</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000041</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gompou Didier Raoul</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">3</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000042</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Nene Bi Foua Emmanuel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">4</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000044</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Assahoule Blanchard</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:03:16</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">19:04:09</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">781</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:03:16 19:04:09</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">5</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000045</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Konate Losseni</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:39:19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:54:56</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">616</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:39:19 17:54:56</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">6</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000046</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Djoué Boga Serge</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:00:34</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:41:08</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">641</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:00:34 18:41:08</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">7</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000047</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kene Derotho Julien</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">8</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000048</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Sanogo Abdoul Karim</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">9</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000049</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Sidibe Abdoul Karim Serge Emmanuel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:58:04</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:58:04</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">10</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000050</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diro Nadege</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:48:09</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:13:58</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">626</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:48:09 18:13:58</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">11</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000031</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Yameogo Kalaga Chantal</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">12</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000032</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diomande Nohoga Aminata</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:07:12</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:22:13</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">615</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:07:12 17:22:13</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">13</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000033</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Sea Nesmond Eloge</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:24:35</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:39:47</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">555</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:24:35 17:39:47</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">14</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000034</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Adegno Kossi Alain</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:13:27</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:22:19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">609</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:13:27 17:22:19</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">15</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000035</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gouba David 2eme Jumeaux</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:58:10</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:27:53</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">630</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:58:10 17:27:53</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">16</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000036</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bamba Karim</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:36:22</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:41:04</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">725</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:36:22 18:41:04</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">17</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000037</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diakite Tamba</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">18</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000038</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kobo N'taye Jean Marc</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000039</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Oula Paterne</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:56:41</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:51:33</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">715</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:56:41 18:51:33</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">20</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000040</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ouedraogo Isaac Mamadou</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:01:11</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:01:11</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">21</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000021</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouassi Konan Stéphane</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">22</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000022</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Soro Marie Prisca</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">23</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000023</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Koffi Benienthio Mazola</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">24</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000024</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diakite Drissa</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:00:24</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:23:11</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">623</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:00:24 17:23:11</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">25</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000025</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Soumahoro Golou Carine</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:07:35</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:29:44</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">562</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:07:35 17:29:44</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">26</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000026</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Hounvide Amenan Anette</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:05:48</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:52:38</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">647</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:05:48 17:52:38</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">27</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000027</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Soro Tinnezon</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:52:56</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:12:57</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">620</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:52:56 18:12:57</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">28</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000028</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Adou Kouakou Yann Laurel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">29</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000029</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Lonzo Yao Firmin</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">30</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000030</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">N'goran N'guessan Samson</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">31</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000011</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bakayoko Tcheninma</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">32</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000012</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Sare Amidou</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">33</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000013</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Fofana Yaya</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">34</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000014</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">N'diaye Mamadou William Parfait</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:13:48</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:21:02</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">607</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:13:48 17:21:02</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">35</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000015</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pepe Thea</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">36</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000016</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diakite Mouhamed Cedric Malick</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">37</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000017</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Hounoumou Elise</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:07:43</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:39:43</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">572</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:07:43 17:39:43</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">38</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000018</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Yaha Jean Madoche</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:21:42</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:21:42</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">39</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000019</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouassi Kouassi Theodore</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">40</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000020</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ouattara Aminatou</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">41</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000001</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouadio Affouété Luc</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">42</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000002</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bahi Kipre Wilfried Ezechiel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:03:44</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:17:43</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">614</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:03:44 17:17:43</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">43</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000003</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Traore Nouveau</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:01:44</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">19:39:00</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">757</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:01:44 19:39:00</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">44</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000004</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Acossi Boiboulo Abel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">45</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000005</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Dehe Zanhante Andre</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:21:45</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:42:36</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">681</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:21:45 18:42:36</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">46</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000006</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gnepie Yavo Hilaire Bonaventure</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:39:15</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:10:08</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">511</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">511</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">29</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:39:15 17:10:08</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">47</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000007</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Teki Stanislas</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">48</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000008</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bitah Botti Alexandre</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:44:40</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:27:39</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">523</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">523</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:44:40 17:27:39</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">49</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000009</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Misserebe Kolia Jean Claude</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">50</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000010</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Amian Kouassi Franck</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:55:44</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:23:37</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">628</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:55:44 17:23:37</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">51</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000052</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Mahan Namon Vanessa Andrée</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Femme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">52</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000053</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diaby Bassa Nourra</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Femme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:38:34</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">19:11:36</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">633</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:38:34 19:11:36</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">53</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000054</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouko Armand Michel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">54</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000055</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Coulibaly Guy Emmanuel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">55</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000057</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Dindanne Moustapha</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:34:26</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:37:45</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">603</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:34:26 17:37:45</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">56</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000058</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diakite Yann Soce</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">57</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000059</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">N''guessan Kacou Paul</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:09:10</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:22:43</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">554</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:09:10 17:22:43</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">58</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000060</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Soumahoro Yaya</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:46:29</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">19:26:13</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">700</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:46:29 19:26:13</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">59</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000061</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gouet Willy Franck</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:44:24</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:44:24</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">60</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000062</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Akpe Ahoure Barthelemy Paterne</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">61</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000064</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Oulai Zlande Sara</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Femme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">62</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000065</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Cancerl Brmpi Philippe Sylvain</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">63</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000066</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Falle Epiphane Jaures</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">64</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000067</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kambou Sie Herve</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:25:27</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:21:22</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">596</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:25:27 17:21:22</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">65</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000068</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kone Sie Mohamed</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:08:04</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:45:53</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">758</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:08:04 18:45:53</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">66</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000069</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Yapi Achi Isidore</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:59:11</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:20:34</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">561</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:59:11 17:20:34</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">67</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000070</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ouattara Youssouf</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">68</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000071</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Zougmore Abdoul Razack</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">69</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000072</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Tia Dosso Yves</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:27:22</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:23:03</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">656</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:27:22 17:23:03</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">70</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000073</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Keita Soualio</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">71</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000075</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bahi Toh Bi Trazie Jean Marc</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:06:36</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:21:11</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">615</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:06:36 17:21:11</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">72</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000076</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Begnena Djedje Donovane</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">73</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000077</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bohe Emmanuel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">74</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000078</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Koffi N''guessan Yves Innocent</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">75</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000080</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ouedraogo Adama</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">76</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000081</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Sangare Dramane</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">77</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000082</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Christian</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">78</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000083</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kamate Mahaki Honorat</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">79</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000084</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Meite Lassana</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">21:06:15</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">21:06:15</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">80</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000085</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gnapi Mohamed</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:45:48</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:57:34</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">612</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:45:48 17:57:34</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">81</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000086</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Yao Adjoua Marie</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Femme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">82</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000087</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Mela Golou Rachelle</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Femme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:41:59</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">18:41:59</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">83</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000088</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Zoko Jean Wilffred</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">84</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000089</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gouet Michael</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">85</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000090</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Angora Ekissi Moise</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:13:54</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:56:44</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">643</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:13:54 17:56:44</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">86</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000091</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Tiowa Samuel</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:53:32</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:20:46</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">567</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:53:32 17:20:46</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">87</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000092</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ta Bi Tra Jean-Marie</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">88</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000093</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Dje N''dri Kevin</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">89</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000094</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Traore Abdallah Cheick Tidiane</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">90</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000095</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouassi N''guessan Jean Christophe</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">91</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000096</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Bani Yaya</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:59:16</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:24:16</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">565</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">07:59:16 17:24:16</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">92</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000097</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Soka Sekou Mamadi</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">93</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000098</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Silue Gniensinapari</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">94</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000099</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Gondo Tally Jean-claude</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">95</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000100</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Konate Souleymane</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">96</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000101</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Koroma Losseni</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">97</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000102</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Diabate Said</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:27:28</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:10:21</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">523</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">523</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">08:27:28 08:27:31 17:10:21</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">98</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000103</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Koffi Konan Antoine</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:56:16</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">17:39:15</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">643</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Pres</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">06:56:16 17:39:15</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">99</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000104</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kone Adama</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">100</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000105</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouassi Yao Christian Aristide</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">101</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000106</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Cisse Bakary</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">102</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000107</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ouraga Ahipo</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+<td align="center" style="vnd.ms-excel.numberformat:@">103</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">00000108</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Kouao Wilson Richard</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">DYM ANGRE</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Homme</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">2025-09-19</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Ven.</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">Horaire Dym(08:00:00-17:00:00)</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">240</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">540</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">0</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">R-Pres-T</td>
+<td align="center" style="vnd.ms-excel.numberformat:@">-</td>
+</tr>
+</table>
+<!-- SECTION: Detail3 -->
+<table class="Detail3">
+<tr>
+<td nowrap="nowrap" align="left" style="vnd.ms-excel.numberformat:@">Remarque:  M = Demander un congé/voyage d’affaires; R = En retard; T = Départ en avance; Pres = Présent; - = Heures supplémentaires 1; - = Heures supplémentaires 2; - = Heures supplémentaires 3; Abs = Absent; # = Week-end;
+Nombre d’unités minimal:  Travail-min.; Heures supplémentaires-min.; Présent-min.; En retard-min.; En Avance-min.; Absent-min.; Départ-min.;
+Format de l'heure:  Travail-MM; Heures supplémentaires-MM; Présent-MM; En retard-MM; En Avance-MM; Absent-MM; Départ-MM;</td>
+</tr>
+<tr>
+<td nowrap="nowrap" align="left" style="vnd.ms-excel.numberformat:@">Date/Heure : 2025-09-20 08:25:14</td>
+</tr>
+</table>
+<!-- SECTION: PF -->
+<table class="PF">
+<tr>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,27 @@
+/votre_projet/
+├── actions/
+│   ├── delete_ouvrage.php
+│   ├── delete_photo.php
+│   ├── regenerate_pdf.php
+│   └── update_rapport.php
+├── assets/
+│   ├── css/
+│   │   └── styles.css
+│   ├── img/
+│   │   └── logo.png
+│   └── js/
+│       ├── form-validation.js
+│       ├── image-optimization.js
+│       ├── ouvrage-management.js
+│       ├── ouvrage-manager.js
+│       └── pdf-generation.js
+├── config/
+│   └── config.php
+├── lib/
+│   └── tcpdf/   # Bibliothèque PDF à télécharger
+├── uploads/
+│   ├── pdf/     # Stockage des PDFs générés
+│   └── photos/  # Stockage des photos d'ouvrages
+├── create_rapport.php
+├── edit_rapport.php
+└── index.php

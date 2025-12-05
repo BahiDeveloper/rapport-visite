@@ -1,0 +1,550 @@
+[2025-04-17 13:52:51] Démarrage du script client_reports
+[2025-04-17 13:52:51] Variables GET
+Array
+(
+    [client_id] => 148
+)
+
+[2025-04-17 13:52:51] ID client
+148
+[2025-04-17 13:52:51] Rapports trouvés
+1
+[2025-04-17 16:37:10] Démarrage du script client_reports
+[2025-04-17 16:37:10] Variables GET
+Array
+(
+    [client_id] => 51
+)
+
+[2025-04-17 16:37:10] ID client
+51
+[2025-04-17 16:37:10] Rapports trouvés
+0
+[2025-05-07 14:56:04] Démarrage du script client_reports
+[2025-05-07 14:56:04] Variables GET
+Array
+(
+    [client_id] => 154
+)
+
+[2025-05-07 14:56:04] ID client
+154
+[2025-05-07 14:56:04] Rapports trouvés
+1
+[2025-05-08 13:48:44] Démarrage du script client_reports
+[2025-05-08 13:48:44] Variables GET
+Array
+(
+    [client_id] => 162
+)
+
+[2025-05-08 13:48:44] ID client
+162
+[2025-05-08 13:48:44] Rapports trouvés
+1
+[2025-05-08 13:51:39] Démarrage du script client_reports
+[2025-05-08 13:51:39] Variables GET
+Array
+(
+    [client_id] => 163
+)
+
+[2025-05-08 13:51:39] ID client
+163
+[2025-05-08 13:51:39] Rapports trouvés
+2
+[2025-05-15 12:40:57] Démarrage du script client_reports
+[2025-05-15 12:40:57] Variables GET
+Array
+(
+    [client_id] => 163
+)
+
+[2025-05-15 12:40:57] ID client
+163
+[2025-05-15 12:40:57] Rapports trouvés
+2
+[2025-05-15 13:21:18] Démarrage du script client_reports
+[2025-05-15 13:21:18] Variables GET
+Array
+(
+    [client_id] => 163
+)
+
+[2025-05-15 13:21:18] ID client
+163
+[2025-05-15 13:21:18] Rapports trouvés
+2
+[2025-05-15 18:40:31] Démarrage du script client_reports
+[2025-05-15 18:40:31] Variables GET
+Array
+(
+    [client_id] => 163
+)
+
+[2025-05-15 18:40:31] ID client
+163
+[2025-05-15 18:40:31] Rapports trouvés
+2
+[2025-05-15 18:41:10] Démarrage du script client_reports
+[2025-05-15 18:41:10] Variables GET
+Array
+(
+    [client_id] => 163
+)
+
+[2025-05-15 18:41:10] ID client
+163
+[2025-05-15 18:41:10] Rapports trouvés
+2
+[2025-05-16 17:27:09] Démarrage du script client_reports
+[2025-05-16 17:27:09] Variables GET
+Array
+(
+    [client_id] => 174
+)
+
+[2025-05-16 17:27:09] ID client
+174
+[2025-05-16 17:27:09] Rapports trouvés
+1
+[2025-05-20 13:38:14] Démarrage du script client_reports
+[2025-05-20 13:38:14] Variables GET
+Array
+(
+    [client_id] => 154
+)
+
+[2025-05-20 13:38:14] ID client
+154
+[2025-05-20 13:38:14] Rapports trouvés
+2
+[2025-05-23 11:21:25] Démarrage du script client_reports
+[2025-05-23 11:21:25] Variables GET
+Array
+(
+    [client_id] => 173
+)
+
+[2025-05-23 11:21:25] ID client
+173
+[2025-05-23 11:21:25] Rapports trouvés
+1
+[2025-05-30 10:35:18] Démarrage du script client_reports
+[2025-05-30 10:35:18] Variables GET
+Array
+(
+    [client_id] => 173
+)
+
+[2025-05-30 10:35:18] ID client
+173
+[2025-05-30 10:35:18] Rapports trouvés
+2
+[2025-06-25 18:26:07] Démarrage du script client_reports
+[2025-06-25 18:26:07] Variables GET
+Array
+(
+    [client_id] => 184
+)
+
+[2025-06-25 18:26:07] ID client
+184
+[2025-06-25 18:26:07] Rapports trouvés
+1
+[2025-06-30 10:56:06] Démarrage du script client_reports
+[2025-06-30 10:56:06] Variables GET
+Array
+(
+    [client_id] => 184
+)
+
+[2025-06-30 10:56:06] ID client
+184
+[2025-06-30 10:56:06] Rapports trouvés
+2
+[2025-06-30 13:06:18] Démarrage du script client_reports
+[2025-06-30 13:06:18] Variables GET
+Array
+(
+    [client_id] => 189
+)
+
+[2025-06-30 13:06:18] ID client
+189
+[2025-06-30 13:06:18] Rapports trouvés
+1
+[2025-06-30 13:07:09] Démarrage du script client_reports
+[2025-06-30 13:07:09] Variables GET
+Array
+(
+    [client_id] => 189
+)
+
+[2025-06-30 13:07:09] ID client
+189
+[2025-06-30 13:07:09] Rapports trouvés
+1
+[2025-06-30 13:30:05] Démarrage du script client_reports
+[2025-06-30 13:30:05] Variables GET
+Array
+(
+    [client_id] => 189
+)
+
+[2025-06-30 13:30:05] ID client
+189
+[2025-06-30 13:30:05] Rapports trouvés
+1
+[2025-07-04 12:33:34] Démarrage du script client_reports
+[2025-07-04 12:33:35] Variables GET
+Array
+(
+    [client_id] => 184
+)
+
+[2025-07-04 12:33:35] ID client
+184
+[2025-07-04 12:33:35] Rapports trouvés
+2
+[2025-07-09 11:17:10] Démarrage du script client_reports
+[2025-07-09 11:17:10] Variables GET
+Array
+(
+    [client_id] => 173
+)
+
+[2025-07-09 11:17:10] ID client
+173
+[2025-07-09 11:17:10] Rapports trouvés
+3
+[2025-07-09 11:43:28] Démarrage du script client_reports
+[2025-07-09 11:43:28] Variables GET
+Array
+(
+    [client_id] => 173
+)
+
+[2025-07-09 11:43:28] ID client
+173
+[2025-07-09 11:43:28] Rapports trouvés
+4
+[2025-07-10 11:55:18] Démarrage du script client_reports
+[2025-07-10 11:55:18] Variables GET
+Array
+(
+    [client_id] => 182
+)
+
+[2025-07-10 11:55:18] ID client
+182
+[2025-07-10 11:55:18] Rapports trouvés
+1
+[2025-07-11 12:08:13] Démarrage du script client_reports
+[2025-07-11 12:08:13] Variables GET
+Array
+(
+    [client_id] => 199
+)
+
+[2025-07-11 12:08:13] ID client
+199
+[2025-07-11 12:08:13] Rapports trouvés
+1
+[2025-07-11 18:50:52] Démarrage du script client_reports
+[2025-07-11 18:50:52] Variables GET
+Array
+(
+    [client_id] => 190
+)
+
+[2025-07-11 18:50:52] ID client
+190
+[2025-07-11 18:50:52] Rapports trouvés
+1
+[2025-07-14 12:40:19] Démarrage du script client_reports
+[2025-07-14 12:40:19] Variables GET
+Array
+(
+    [client_id] => 199
+)
+
+[2025-07-14 12:40:19] ID client
+199
+[2025-07-14 12:40:19] Rapports trouvés
+0
+[2025-07-16 16:55:00] Démarrage du script client_reports
+[2025-07-16 16:55:00] Variables GET
+Array
+(
+    [client_id] => 178
+)
+
+[2025-07-16 16:55:00] ID client
+178
+[2025-07-16 16:55:00] Rapports trouvés
+1
+[2025-07-16 17:47:24] Démarrage du script client_reports
+[2025-07-16 17:47:24] Variables GET
+Array
+(
+    [client_id] => 154
+)
+
+[2025-07-16 17:47:24] ID client
+154
+[2025-07-16 17:47:24] Rapports trouvés
+2
+[2025-07-18 13:46:13] Démarrage du script client_reports
+[2025-07-18 13:46:13] Variables GET
+Array
+(
+    [client_id] => 202
+)
+
+[2025-07-18 13:46:13] ID client
+202
+[2025-07-18 13:46:13] Rapports trouvés
+1
+[2025-07-21 11:26:54] Démarrage du script client_reports
+[2025-07-21 11:26:54] Variables GET
+Array
+(
+    [client_id] => 199
+)
+
+[2025-07-21 11:26:54] ID client
+199
+[2025-07-21 11:26:54] Rapports trouvés
+1
+[2025-07-31 12:02:55] Démarrage du script client_reports
+[2025-07-31 12:02:55] Variables GET
+Array
+(
+    [client_id] => 153
+)
+
+[2025-07-31 12:02:55] ID client
+153
+[2025-07-31 12:02:55] Rapports trouvés
+0
+[2025-08-08 18:55:39] Démarrage du script client_reports
+[2025-08-08 18:55:39] Variables GET
+Array
+(
+    [client_id] => 204
+)
+
+[2025-08-08 18:55:39] ID client
+204
+[2025-08-08 18:55:39] Rapports trouvés
+1
+[2025-08-13 10:28:51] Démarrage du script client_reports
+[2025-08-13 10:28:51] Variables GET
+Array
+(
+    [client_id] => 196
+)
+
+[2025-08-13 10:28:51] ID client
+196
+[2025-08-13 10:28:51] Rapports trouvés
+2
+[2025-08-27 18:36:54] Démarrage du script client_reports
+[2025-08-27 18:36:54] Variables GET
+Array
+(
+    [client_id] => 165
+)
+
+[2025-08-27 18:36:54] ID client
+165
+[2025-08-27 18:36:54] Rapports trouvés
+1
+[2025-08-27 18:37:25] Démarrage du script client_reports
+[2025-08-27 18:37:25] Variables GET
+Array
+(
+    [client_id] => 196
+)
+
+[2025-08-27 18:37:25] ID client
+196
+[2025-08-27 18:37:25] Rapports trouvés
+3
+[2025-09-09 10:28:43] Démarrage du script client_reports
+[2025-09-09 10:28:43] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-09 10:28:43] ID client
+124
+[2025-09-09 10:28:43] Rapports trouvés
+1
+[2025-09-09 15:59:03] Démarrage du script client_reports
+[2025-09-09 15:59:03] Variables GET
+Array
+(
+    [client_id] => 130
+)
+
+[2025-09-09 15:59:03] ID client
+130
+[2025-09-09 13:59:03] Rapports trouvés
+0
+[2025-09-17 17:05:49] Démarrage du script client_reports
+[2025-09-17 17:05:49] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-17 17:05:49] ID client
+124
+[2025-09-17 15:05:49] Rapports trouvés
+2
+[2025-09-17 18:10:04] Démarrage du script client_reports
+[2025-09-17 18:10:04] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-17 18:10:04] ID client
+124
+[2025-09-17 16:10:04] Rapports trouvés
+2
+[2025-09-17 18:40:40] Démarrage du script client_reports
+[2025-09-17 18:40:40] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-17 18:40:40] ID client
+124
+[2025-09-17 16:40:40] Rapports trouvés
+2
+[2025-09-17 18:48:54] Démarrage du script client_reports
+[2025-09-17 18:48:54] Variables GET
+Array
+(
+    [client_id] => 126
+)
+
+[2025-09-17 18:48:54] ID client
+126
+[2025-09-17 16:48:54] Rapports trouvés
+0
+[2025-09-18 10:06:49] Démarrage du script client_reports
+[2025-09-18 10:06:49] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-18 10:06:49] ID client
+124
+[2025-09-18 08:06:49] Rapports trouvés
+2
+[2025-09-18 10:32:15] Démarrage du script client_reports
+[2025-09-18 10:32:15] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-18 10:32:15] ID client
+124
+[2025-09-18 08:32:15] Rapports trouvés
+2
+[2025-09-18 11:04:14] Démarrage du script client_reports
+[2025-09-18 11:04:14] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-18 11:04:14] ID client
+124
+[2025-09-18 09:04:14] Rapports trouvés
+2
+[2025-09-18 12:18:39] Démarrage du script client_reports
+[2025-09-18 12:18:39] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-18 12:18:39] ID client
+124
+[2025-09-18 10:18:39] Rapports trouvés
+0
+[2025-09-18 13:10:42] Démarrage du script client_reports
+[2025-09-18 13:10:42] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-18 13:10:42] ID client
+124
+[2025-09-18 11:10:42] Rapports trouvés
+0
+[2025-09-23 13:22:28] Démarrage du script client_reports
+[2025-09-23 13:22:28] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-23 13:22:28] ID client
+124
+[2025-09-23 11:22:28] Rapports trouvés
+0
+[2025-09-25 13:31:43] Démarrage du script client_reports
+[2025-09-25 13:31:43] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-25 13:31:43] ID client
+124
+[2025-09-25 11:31:43] Rapports trouvés
+0
+[2025-09-25 13:33:18] Démarrage du script client_reports
+[2025-09-25 13:33:18] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-25 13:33:18] ID client
+124
+[2025-09-25 11:33:18] Rapports trouvés
+0
+[2025-09-27 22:54:05] Démarrage du script client_reports
+[2025-09-27 22:54:05] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-27 22:54:05] ID client
+124
+[2025-09-27 20:54:05] Rapports trouvés
+0
+[2025-09-29 16:57:34] Démarrage du script client_reports
+[2025-09-29 16:57:34] Variables GET
+Array
+(
+    [client_id] => 124
+)
+
+[2025-09-29 16:57:34] ID client
+124
+[2025-09-29 14:57:34] Rapports trouvés
+0

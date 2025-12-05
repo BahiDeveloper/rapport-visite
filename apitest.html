@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculateur de Distance en Côte d'Ivoire</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 30px;
+            margin-top: 30px;
+        }
+        .select2-container {
+            width: 100% !important;
+        }
+        #result {
+            background-color: #e9ecef;
+            border-radius: 5px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .hint {
+            color: #6c757d;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center mb-4">Calculateur de Distance en Côte d'Ivoire</h1>
+        
+        <div class="form-group">
+            <label for="start-location">Lieu de départ :</label>
+            <select id="start-location" class="form-control"></select>
+            <div class="hint">Commencez à saisir un lieu en Côte d'Ivoire (ville, région, etc.)</div>
+        </div>
+        
+        <div class="form-group">
+            <label for="end-location">Destination :</label>
+            <select id="end-location" class="form-control"></select>
+            <div class="hint">Sélectionnez votre destination en Côte d'Ivoire</div>
+        </div>
+        
+        <div class="text-center">
+            <button id="calculate-btn" class="btn btn-primary">
+                Calculer la distance et le temps de trajet
+            </button>
+        </div>
+        
+        <div id="result" class="text-center" style="display:none;">
+            <h3>Résultats du calcul</h3>
+            <div id="distance-result"></div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Configuration des champs de sélection avec autocomplétion
+            $('#start-location, #end-location').select2({
+                placeholder: 'Saisissez un lieu en Côte d\'Ivoire',
+                minimumInputLength: 2,
+                ajax: {
+                    url: 'geocoder.php',
+                    dataType: 'json',
+                    delay: 250,
+                    data: function (params) {
+                        return {
+                            action: 'search',
+                            query: params.term
+                        };
+                    },
+                    processResults: function (data) {
+                        return {
+                            results: data.locations.map(loc => ({
+                                id: loc.id,
+                                text: loc.text,
+                                coords: loc.coords
+                            }))
+                        };
+                    },
+                    cache: true
+                }
+            });
+
+            // Gestionnaire du bouton de calcul
+            $('#calculate-btn').on('click', function() {
+                const startLocation = $('#start-location').select2('data')[0];
+                const endLocation = $('#end-location').select2('data')[0];
+                
+                if (!startLocation || !endLocation) {
+                    alert('Veuillez sélectionner un lieu de départ et une destination');
+                    return;
+                }
+
+                // Appel AJAX pour calculer la distance
+                $.ajax({
+                    url: 'geocoder.php',
+                    method: 'POST',
+                    data: {
+                        action: 'calculate_distance',
+                        coords1: JSON.stringify(startLocation.coords),
+                        coords2: JSON.stringify(endLocation.coords)
+                    },
+                    dataType: 'json',
+                    success: function(response) {
+                        if (response.status === 'succès') {
+                            // Afficher les résultats
+                            $('#distance-result').html(`
+                                <p><strong>Départ :</strong> ${startLocation.text}</p>
+                                <p><strong>Destination :</strong> ${endLocation.text}</p>
+                                <p><strong>Distance :</strong> ${response.distance} km</p>
+                                <p><strong>Temps de trajet routier estimé :</strong> 
+                                   ${response.road_time.toFixed(2)} heures 
+                                   (${(response.road_time * 60).toFixed(0)} minutes)
+                                </p>
+                                <p><strong>Temps de vol estimé :</strong> 
+                                   ${response.flight_time.toFixed(2)} heures
+                                </p>
+                            `);
+                            $('#result').show();
+                        } else {
+                            alert('Erreur de calcul : ' + response.message);
+                        }
+                    },
+                    error: function() {
+                        alert('Erreur de communication avec le serveur');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
